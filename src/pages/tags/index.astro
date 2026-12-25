@@ -1,0 +1,33 @@
+---
+import Layout from "../../components/Layout.astro";
+import Navbar from "../../components/Navbar.astro";
+import { getTagGroups, siteUrl } from "../../lib/tags";
+const groups = await getTagGroups();
+---
+<Layout title="Tags — Light & Lens">
+  <Navbar />
+  <main>
+    <p class="eyebrow">Explore</p>
+    <h1>Tags</h1>
+    <p>Browse photo series by subject or place.</p>
+    {groups.length ? (
+      <div class="tag-list">
+        {groups.map(group => (
+          <a href={siteUrl(`/tags/${encodeURIComponent(group.slug)}`)}>
+            {group.label} <small>{group.posts.length}</small>
+          </a>
+        ))}
+      </div>
+    ) : <p>No tags yet.</p>}
+  </main>
+</Layout>
+<style>
+  main { max-width: 1000px; margin: 0 auto; padding: 9rem 2rem 5rem; min-height: 80vh; }
+  .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: .2em; font-size: .65rem; }
+  h1 { font-family: var(--serif); font-size: clamp(3rem, 7vw, 5rem); font-weight: 300; }
+  p { color: var(--muted); margin: 1rem 0; }
+  .tag-list { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 3rem; }
+  a { border: 1px solid rgba(245,242,236,.2); padding: .7rem 1rem; color: var(--paper); }
+  a:hover, a:focus-visible { border-color: var(--accent); color: var(--accent); }
+  small { margin-left: .4rem; color: var(--muted); }
+</style>

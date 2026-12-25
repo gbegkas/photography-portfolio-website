@@ -1,0 +1,17 @@
+---
+import { siteUrl, tagSlug } from "../lib/tags";
+const { tags = [] } = Astro.props as { tags?: string[] };
+const unique = [...new Map(tags.map(tag => [tagSlug(tag), tag])).entries()].filter(([slug]) => slug);
+---
+{unique.length > 0 && (
+  <nav class="post-tags" aria-label="Post tags">
+    <span>Tags</span>
+    {unique.map(([slug, label]) => <a href={siteUrl(`/tags/${encodeURIComponent(slug)}`)}>{label}</a>)}
+  </nav>
+)}
+<style>
+  .post-tags { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin: 1.5rem 0; }
+  span { font-size: .65rem; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+  a { border: 1px solid rgba(245,242,236,.2); padding: .35rem .8rem; color: var(--paper); font-size: .8rem; }
+  a:hover, a:focus-visible { color: var(--accent); border-color: var(--accent); }
+</style>
