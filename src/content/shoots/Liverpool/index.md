@@ -1,7 +1,7 @@
 ---
 title: Liverpool
 description: YNWA
-cover: ./825A4290.jpg\
+cover: ./825A4290.jpg
 tags:
   - Liverpool
   - England
