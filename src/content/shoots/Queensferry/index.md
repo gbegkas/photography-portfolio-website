@@ -99,7 +99,7 @@ description: 'A Day Exploring South Queensferry'
 date: 2026-11-20
 ---
 
-During my latest trip to [Edinburgh](/shoots/edinbrugh-2026/), I took a day trip to South Queensferry to see the three magnificent bridges spanning the Firth of Forth. Built in three different eras, these structures are a remarkable showcase of how bridge engineering has evolved over time.
+During my latest trip to [**Edinburgh**](/shoots/edinbrugh-2026/), I took a day trip to South Queensferry to see the three magnificent bridges spanning the Firth of Forth. Built in three different eras, these structures are a remarkable showcase of how bridge engineering has evolved over time.
 
 The oldest and most recognisable of the three is the Forth Bridge, a cantilever railway bridge connecting Edinburgh and the Lothians with Fife. Constructed between 1883 and 1890, its distinctive red colour and striking industrial design make it one of Scotland's most iconic landmarks. It remains the world's longest multi-span cantilever bridge. On my previous trip to Scotland, I was lucky enough to cross it by train on my way north. This time, I was determined to admire it from the ground.
 
