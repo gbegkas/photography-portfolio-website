@@ -196,6 +196,10 @@ imageDims:
     height: 2795
 title: A Photographic Escape
 description: Finding New Perspectives in Berlin
+tags: 
+  - Germany
+  - Berlin
+  - Traveling
 date: 2026-10-19
 ---
 

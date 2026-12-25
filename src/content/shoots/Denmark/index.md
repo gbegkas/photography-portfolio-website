@@ -3,6 +3,9 @@ title: Denmark
 description: 'Cityscapes, LEGO and two brothers exploring Denmark'
 cover: ./825A4221.jpg
 date: 2026-05-09T00:00:00.000Z
+tags: 
+  - Denmark
+  - Traveling
 images:
   - ./825A4221.jpg
   - ./825A4226.jpg

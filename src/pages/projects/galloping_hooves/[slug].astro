@@ -1,4 +1,5 @@
 ---
+import PostTags from "../../../components/PostTags.astro";
 import Layout from "../../../components/Layout.astro";
 import Navbar from "../../../components/Navbar.astro";
 import { getCollection } from "astro:content";
@@ -88,6 +89,8 @@ const folder = shoot.id.replace(/\/index\.md$/, '');
         <p class="no-images">No images found for this shoot.</p>
       )}
     </div>
+
+    <div class="tag-wrap"><PostTags tags={shoot.data.tags} /></div>
 
     <footer class="shoot-footer">
       <a href={url('/projects/galloping_hooves')} class="footer-back">← Back to all work</a>
@@ -223,6 +226,8 @@ const folder = shoot.id.replace(/\/index\.md$/, '');
 </script>
 
 <style>
+  .tag-wrap { max-width: 1280px; margin: 0 auto; padding: 0 3rem; }
+  @media (max-width: 640px) { .tag-wrap { padding: 0 1.25rem; } }
   .shoot-page { min-height: 100vh; }
 
   /* ── Hero ─────────────────────────────────────────────────────────────── */

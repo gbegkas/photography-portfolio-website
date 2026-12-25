@@ -3,6 +3,9 @@ title: Scotland
 description: 'Cold streets, wild landscapes and unforgettable light'
 cover: ./825A0670.jpg
 date: 2025-03-25T00:00:00.000Z
+tags: 
+  - Scotland
+  - Traveling
 images:
   - ./825A0004.jpg
   - ./825A0021.jpg

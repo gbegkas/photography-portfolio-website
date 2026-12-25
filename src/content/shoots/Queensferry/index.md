@@ -96,6 +96,9 @@ imageDims:
     height: 4000
 title: Three Bridges, Three Eras
 description: 'A Day Exploring South Queensferry'
+tags: 
+  - Scotland
+  - Traveling
 date: 2026-11-20
 ---
 

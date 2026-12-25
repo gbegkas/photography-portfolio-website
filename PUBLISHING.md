@@ -88,3 +88,16 @@ The generated image list is sorted by filename. Edit its order after generation 
 - **Unexpected order:** check the date for portfolio cards, `order` for Galloping Hooves cards, and the `images` list for gallery order.
 - **Generator cannot import modules:** install Pillow and python-frontmatter in the Python environment used to run the script.
 - **Build fails:** check YAML indentation and required fields against `src/content/config.ts`.
+
+## Tags
+
+Add tags by hand to a post's frontmatter. There is no predefined list.
+
+```yaml
+tags:
+  - Traveling
+  - Scotland
+  - Astrophotography
+```
+
+The Tags navigation link opens the index at `/tags`. Selecting a tag shows all series using it, and each post also links to its tags. Tags work for both portfolio and Galloping Hooves posts. Names are normalized into URL slugs, so capitalization and punctuation variants that produce the same slug share a page. Use consistent spelling for each tag. Posts without tags continue to work normally.

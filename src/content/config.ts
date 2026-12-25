@@ -6,6 +6,7 @@ const shootSchema = z.object({
   cover: z.string(),
   order: z.number().default(0),
   images: z.array(z.string()),
+  tags: z.array(z.string().trim().min(1)).optional(),
   date: z.coerce.date(),
   instagramUrls: z.array(z.string().url()).optional(),
   featuredImages: z.array(z.number()).optional(), // 0-based indexes of images to render large

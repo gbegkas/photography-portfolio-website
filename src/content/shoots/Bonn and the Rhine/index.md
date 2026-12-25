@@ -3,6 +3,9 @@ title: Bonn and the Rhine
 description: 'Came for the hackathon, stayed for the photographs'
 cover: ./825A4069.jpg
 date: 2025-09-30T00:00:00.000Z
+tags: 
+  - Germany
+  - Traveling
 images:
   - ./20250925_130207(1).jpg
   - ./20250925_165029.jpg
