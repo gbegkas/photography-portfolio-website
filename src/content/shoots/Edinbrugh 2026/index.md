@@ -172,7 +172,7 @@ imageDims:
     height: 4176
 title: Edinburgh, Once Again
 description: 'A Familiar City, New Perspectives'
-date: 2026-12-25
+date: 2026-11-19
 ---
 
 A close friend's graduation was the perfect excuse to visit my beloved Edinburgh for the third time. This time, in late November. The trip had been planned a few months in advance and, although I knew it wasn't exactly the best time of year to visit Scotland because of its unpredictable weather, I was determined to be prepared for everything and not let the weather affect my plans.
