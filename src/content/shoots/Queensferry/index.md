@@ -59,8 +59,8 @@ imageDims:
     width: 2777
     height: 3797
   ./825A8131-Pano.jpg:
-    width: 13271
-    height: 8847
+    width: 6000
+    height: 4000
   ./825A8159.jpg:
     width: 4000
     height: 6000
@@ -89,8 +89,8 @@ imageDims:
     width: 5106
     height: 3404
   ./825A8216-Pano-2.jpg:
-    width: 11205
-    height: 7470
+    width: 6000
+    height: 4000
   ./825A8225.jpg:
     width: 6000
     height: 4000
