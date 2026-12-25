@@ -21,6 +21,12 @@ if [[ ! -d "$folder" || -z "$name" || "$name" == */* || "$name" == "." || "$name
   exit 1
 fi
 
+# Keep unrelated staged changes out of the publishing commit.
+if ! git diff --cached --quiet; then
+  echo 'Git already has staged changes. Commit or unstage them before publishing.' >&2
+  exit 1
+fi
+
 python3 shoot_gen.py "$folder"
 echo
 echo "Review $folder/index.md now. Press Enter to continue, or Ctrl+C to stop."
@@ -29,4 +35,11 @@ npm run build
 echo "Uploading photos to r2:light-lens-photos/$collection/$name"
 rclone copy "$folder" "r2:light-lens-photos/$collection/$name" --exclude '*.md' --exclude '.DS_Store' --progress
 echo
-echo 'Build and upload complete. Deploy the site using your usual workflow.'
+git add -- "$folder"
+if git diff --cached --quiet; then
+  echo 'No changes to commit for this series.'
+else
+  git commit -m "$name post"
+fi
+git push
+echo 'Build, upload and Git push complete.' 

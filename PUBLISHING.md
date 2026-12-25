@@ -18,9 +18,9 @@ From the project root, with the Python dependencies, Node dependencies and your 
 
 For Galloping Hooves, pass a folder under `src/content/equestrian/` instead.
 
-The command generates or refreshes `index.md`, pauses for you to review and edit it, runs the Astro build, then copies the folder to `r2:light-lens-photos/<collection>/<folder>`. It excludes Markdown and .DS_Store files. It uses `rclone copy` and does not delete remote files. Press Ctrl+C at the review prompt to stop before uploading. Run it in an interactive terminal so the prompt can be answered.
+The command generates or refreshes `index.md`, pauses for you to review and edit it, runs the Astro build, then copies the folder to `r2:light-lens-photos/<collection>/<folder>`. It excludes Markdown and .DS_Store files. It uses `rclone copy` and does not delete remote files. After a successful upload, it stages the series folder, commits it with the message `<folder name> post`, and runs `git push` on the current branch. Press Ctrl+C at the review prompt to stop before uploading. Run it in an interactive terminal so the prompt can be answered. The script stops at the start if other changes are already staged. It skips the commit if the series has no staged changes, then pushes the current branch. A push can also include earlier unpushed commits on that branch.
 
-The command does not deploy the website or post to Instagram. After a successful upload, publish the Markdown through your usual website deployment workflow. If the build or upload fails, the command stops; fix the issue and rerun it. The generator refreshes the image list on every run, so recheck any custom ordering.
+The push publishes the commit to your configured Git remote. Website deployment depends on your existing deployment setup. The command does not post to Instagram. If the build or upload fails, the command stops before committing. If the push fails, the local commit remains; retry the push when ready. The generator refreshes the image list on every run, so recheck any custom ordering.
 
 ## Create a series
 
@@ -57,7 +57,7 @@ The command does not deploy the website or post to Instagram. After a successful
 
 5. Upload the exported photos to the Cloudflare R2 bucket `light-lens-photos` location matching the collection and folder. For this example the object keys are `shoots/Coastal morning/cover.jpg` and `shoots/Coastal morning/01.jpg`. For Galloping Hooves use `equestrian/<folder>/<filename>`. Preserve spelling, capitalization and spaces. Every image and cover referenced in the Markdown must exist at the matching location. `shoot_gen.py` generates Markdown only. Use `publish-shoot.sh` to build and upload in one workflow, or run the copy separately.
 6. Run `npm run dev` and open the series from the home page or Galloping Hooves listing. Check the cover, gallery, lightbox and ordering. The local site still loads photos from the CDN, so upload them before checking.
-7. Run `npm run build` to verify the Astro build. Include the new Markdown and any image files intended for version control in your normal commit and deployment workflow.
+7. Run `npm run build` to verify the Astro build. The combined command stages the series folder according to Git's ignore rules. For a manual workflow, commit and push the files you intend to publish.
 
 ## Frontmatter reference
 
