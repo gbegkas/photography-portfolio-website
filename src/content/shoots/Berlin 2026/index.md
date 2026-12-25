@@ -203,7 +203,7 @@ In October 2026, a two-day scientific conference on agentic AI in Earth
   Observation brought me to Berlin. As always, the conference was also an excuse for
   a short break from everything else. The last couple of months before the trip had
   been very stressful at work and, although I had planned this trip almost half a
-  year in advance, its timing couldn''t have been better. I really needed a break.
+  year in advance, its timing couldn't have been better. I really needed a break.
 
   Although I had attended a few sports events and taken photos of people competing,
   it had been months since I last went on a photography excursion on my own, just
@@ -211,38 +211,38 @@ In October 2026, a two-day scientific conference on agentic AI in Earth
   else aside and focus on my time there: exploring, taking photos and enjoying myself.
 
   I like visiting big cities and photographing their architecture and cityscapes,
-  but I''ve always struggled with busy streets, squares and landmarks. In an effort
+  but I've always struggled with busy streets, squares and landmarks. In an effort
   to improve and find inspiration, I started following more photographers, both professional
   and amateur, on social media. It might not be the most conventional way of learning,
   but I picked up a few interesting ideas and techniques that I wanted to try out.
   I just needed the right opportunity to step outside my comfort zone, and Berlin
   was exactly that.
 
-  I already knew that a good photo doesn''t necessarily have to be perfectly sharp
-  or in focus, but I hadn''t quite figured out how to put that idea into practice.
-  The same goes for other techniques, such as double exposure, that I still haven''t
+  I already knew that a good photo doesn't necessarily have to be perfectly sharp
+  or in focus, but I hadn't quite figured out how to put that idea into practice.
+  The same goes for other techniques, such as double exposure, that I still haven't
   managed to get my head around. This time, however, some of the things I had read
   and watched online finally clicked. One particular technique helped me overcome
   what I used to see as a limitation when photographing busy cityscapes, and the solution
   was surprisingly simple, even if it takes some practice to get right.
 
   When photographing a landmark or a street full of people, the movement and presence
-  of people can easily draw the viewer''s attention away from the actual subject,
-  which might be a building or another architectural feature. Of course, you can''t
+  of people can easily draw the viewer's attention away from the actual subject,
+  which might be a building or another architectural feature. Of course, you can't
   ask everyone to get out of your frame, and while AI can work miracles these days,
-  removing everyone during editing isn''t always an option. At the same time, an entirely
-  empty street or square doesn''t necessarily look natural either.
+  removing everyone during editing isn't always an option. At the same time, an entirely
+  empty street or square doesn't necessarily look natural either.
 
   The trick I experimented with was using a slow shutter speed to blur anything that
   moves, which, in this case, mostly meant the people in the scene. This keeps the
   main subject sharp while turning the moving crowds into a softer, less distracting
   element. More importantly, the people are still there, preserving the sense of life
-  and activity in the scene rather than making it look artificially empty. I didn''t
+  and activity in the scene rather than making it look artificially empty. I didn't
   get as many opportunities to experiment with this as I would have liked, and sometimes
   the conditions made it difficult to use a sufficiently slow shutter speed. This
-  wasn''t the only thing I experimented with, though. I also tried shooting from lower
+  wasn't the only thing I experimented with, though. I also tried shooting from lower
   angles, making use of reflections and planning a few shots in advance. Not everything
-  worked out, of course, but that''s part of the learning process.
+  worked out, of course, but that's part of the learning process.
 
   Over the three days I spent in Berlin and the day I spent in Potsdam, I revisited
   some familiar places but also explored many new ones. It was a nice mix of rediscovering
@@ -251,5 +251,5 @@ In October 2026, a two-day scientific conference on agentic AI in Earth
   wanting to try into practice, experiment without too much pressure and, above all,
   enjoy photography again.
 
-  '' **Equipment used:** Canon EOS R6 Mark II paired with the Canon RF 24-105mm f/4-7.1
+  **Equipment used:** Canon EOS R6 Mark II paired with the Canon RF 24-105mm f/4-7.1
   IS STM, Canon RF 35mm f/1.8 IS STM and Canon RF 100-400mm f/5.6-8 IS USM.
