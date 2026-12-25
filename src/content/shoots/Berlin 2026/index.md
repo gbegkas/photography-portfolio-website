@@ -194,8 +194,12 @@ imageDims:
   ./825A7264.jpg:
     width: 4192
     height: 2795
-title: Finding New Perspectives in Berlin
-description: 'In October 2026, a two-day scientific conference on agentic AI in Earth
+title: A Photographic Escape
+description: Finding New Perspectives in Berlin
+date: 2026-10-19
+---
+
+In October 2026, a two-day scientific conference on agentic AI in Earth
   Observation brought me to Berlin. As always, the conference was also an excuse for
   a short break from everything else. The last couple of months before the trip had
   been very stressful at work and, although I had planned this trip almost half a
@@ -248,6 +252,4 @@ description: 'In October 2026, a two-day scientific conference on agentic AI in 
   enjoy photography again.
 
   '' **Equipment used:** Canon EOS R6 Mark II paired with the Canon RF 24-105mm f/4-7.1
-  IS STM, Canon RF 35mm f/1.8 IS STM and Canon RF 100-400mm f/5.6-8 IS USM.'
-date: 2026-10-19
----
+  IS STM, Canon RF 35mm f/1.8 IS STM and Canon RF 100-400mm f/5.6-8 IS USM.
