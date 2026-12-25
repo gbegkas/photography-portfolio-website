@@ -2,6 +2,9 @@
 title: Under the Night Sky
 description: My first steps into astrophotography
 cover: ./stack2.jpg
+tags:
+  - Astrophotography
+  - Experiments
 date: 2026-08-31T00:00:00.000Z
 images:
   - ./20260712_001453.jpg

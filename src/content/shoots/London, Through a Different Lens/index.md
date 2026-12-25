@@ -2,6 +2,10 @@
 title: 'London, Through a Different Lens'
 description: 'A familiar city, a different approach'
 cover: ./825A3542.jpg
+tags:
+  - England
+  - London
+  - Travelling
 date: 2026-03-10T00:00:00.000Z
 images:
   - ./825A3447.jpg

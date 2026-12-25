@@ -3,6 +3,10 @@ title: Surrey & Portsmouth
 description: Where work trips became photography trips
 date: 2025-06-20T00:00:00.000Z
 cover: ./825A6415-2.jpg
+tags:
+  - Travelling
+  - England
+  - Cityscapes
 images:
   - ./825A0823.jpg
   - ./825A0836.jpg

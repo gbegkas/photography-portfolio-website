@@ -2,6 +2,10 @@
 title: Livaditis
 description: Autumn vibes at Livaditis waterfall
 date: 2025-11-03T00:00:00.000Z
+tags:
+  - Hiking
+  - Landscapes
+  - Nature
 cover: ./825A9505.jpg
 images:
   - ./825A9388.jpg

@@ -199,7 +199,7 @@ description: Finding New Perspectives in Berlin
 tags: 
   - Germany
   - Berlin
-  - Traveling
+  - Travelling
 date: 2026-10-19
 ---
 

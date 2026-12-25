@@ -2,6 +2,9 @@
 title: Crete in summer
 description: 'When Plan "A" fails, bring a camera'
 cover: ./825A2779.jpg
+tags:
+  - Travelling
+  - Crete
 date: 2025-07-30T00:00:00.000Z
 images:
   - ./825A2216.jpg

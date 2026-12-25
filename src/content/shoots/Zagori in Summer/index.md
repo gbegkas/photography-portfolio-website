@@ -1,5 +1,7 @@
 ---
 cover: ./825A6499.jpg
+tags:
+  - Travelling
 images:
 - ./825A6499.jpg
 - ./825A6501.jpg

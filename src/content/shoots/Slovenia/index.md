@@ -3,6 +3,9 @@ title: Slovenia
 description: 'Exploring Ljubljana, Lake Bled and Postjna Cave'
 cover: ./825A9119.jpg
 date: 2024-10-15T00:00:00.000Z
+tags:
+  - Slovenia
+  - Travelling
 images:
   - ./825A8560-Pano.jpg
   - ./825A8571.jpg

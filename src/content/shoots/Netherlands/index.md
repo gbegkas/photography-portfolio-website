@@ -2,6 +2,9 @@
 title: Netherlands
 description: ''
 cover: ./825A2111.jpg
+tags:
+  - Travelling
+  - Netherlands
 date: 2025-06-25T00:00:00.000Z
 images:
   - ./825A0872.jpg

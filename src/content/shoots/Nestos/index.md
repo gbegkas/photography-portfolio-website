@@ -2,6 +2,9 @@
 title: Nestos
 description: Nestos river in late Spring
 date: 2025-05-19T00:00:00.000Z
+tags:
+  - Landscape
+  - Nature
 cover: ./825A1573.jpg
 images:
   - ./825A1550.jpg

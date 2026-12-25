@@ -2,6 +2,8 @@
 title: Abandonment
 description: Abandoned facilities near Xanthi
 date: 2025-05-12T00:00:00.000Z
+tags:
+  - Photo walks
 cover: ./cover.jpg
 images:
   - ./1.jpg

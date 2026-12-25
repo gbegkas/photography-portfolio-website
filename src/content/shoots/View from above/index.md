@@ -2,6 +2,8 @@
 title: View from above
 description: Aerial impressions
 date: 2025-08-10T00:00:00.000Z
+tags:
+  - Airplane view
 cover: ./825A2161.jpg
 images:
   - ./825A1882.jpg

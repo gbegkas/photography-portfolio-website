@@ -2,6 +2,8 @@
 title: Iberian Wildlife
 description: Hide photography in Spain
 date: 2025-12-05T00:00:00.000Z
+tags:
+  - Wildlife
 cover: ./825A2877.jpg
 instagramUrls:
   - >-

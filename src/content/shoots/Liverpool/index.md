@@ -1,7 +1,11 @@
 ---
 title: Liverpool
 description: YNWA
-cover: ./825A4290.jpg
+cover: ./825A4290.jpg\
+tags:
+  - Liverpool
+  - England
+  - Travelling
 date: 2025-12-20T00:00:00.000Z
 images:
   - ./825A4290.jpg

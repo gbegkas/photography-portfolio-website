@@ -2,6 +2,9 @@
 title: Xanthi Carnival Fireworks
 description: Learning to photograph fireworks on the fly
 date: 2026-02-22T00:00:00.000Z
+tags:
+  - Fireworks
+  - Experiments
 cover: ./cover.jpg
 images:
   - ./1.jpg

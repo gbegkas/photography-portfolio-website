@@ -174,7 +174,7 @@ title: Edinburgh, Once Again
 description: 'A Familiar City, New Perspectives'
 tags: 
   - Scotland
-  - Traveling
+  - Travelling
 date: 2026-11-19
 ---
 
